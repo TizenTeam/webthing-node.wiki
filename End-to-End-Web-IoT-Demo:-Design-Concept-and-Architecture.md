@@ -1,4 +1,5 @@
 ## Introduction
+
 Imagine that you are on your way to a rented holiday home you have booked. The weather is changing and you might start wondering about temperature settings in the holiday home. A question might pop up in you mind: “Can I change the holiday home settings to my own preference before reaching there?”
 
 The End to end Web IoT demo is designed to allow an authorized user to access “things” that might be owned by another person, locally and remotely. The design of the demo intends to address “Privacy by design” principle that has been advocated by **GDPR**. **GDPR** is a new European Regulation on personal privacy. It has come into force across European Union (EU) and the European Economic Area (EEA) since from the 25th of May 2018. **GDPR** has far-reaching consequences on how personal data is collected, stored and used in the Internet of Things (IoT) world and across the web. ****Now it is law for IoT solutions to be GDPR compliant in EU and EEA!****
