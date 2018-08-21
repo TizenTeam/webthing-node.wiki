@@ -1,4 +1,3 @@
-# End to End Web IoT Demo: Design Concept and Architecture
 ## Introduction
 Imagine that you are on your way to a rented holiday home you have booked. The weather is changing and you might start wondering about temperature settings in the holiday home. A question might pop up in you mind: “Can I change the holiday home settings to my own preference before reaching there?”
 
