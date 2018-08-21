@@ -1,4 +1,5 @@
 ## Introduction
+
 Imagine that you are on your way to a rented holiday home you have booked. The weather is changing and you might start wondering about temperature settings in the holiday home. A question might pop up in you mind: “Can I change the holiday home settings to my own preference before reaching there?”
 
 The End to end Web IoT demo is designed to allow an authorized user to access “things” that might be owned by another person, locally and remotely. The design of the demo intends to address “Privacy by design” principle that has been advocated by **GDPR**. **GDPR** is a new European Regulation on personal privacy. It has come into force across European Union (EU) and the European Economic Area (EEA) since from the 25th of May 2018. **GDPR** has far-reaching consequences on how personal data is collected, stored and used in the Internet of Things (IoT) world and across the web. ****Now it is law for IoT solutions to be GDPR compliant in EU and EEA!****
@@ -17,7 +18,7 @@ The “Things Project” has introduced an add-on system, which is loosely model
 
 Mozilla IoT has support for gateway framework on **Raspberry Pi 3** and provides a limited number of hardware supports for “things” add-ons. This demo also has been leveraging Mozilla Web-of-things architecture on Samsung devices. From gateway aspect, **Artik 710** has been experimented. And at “things” add-on aspect, it created add-ons for **Tizen:RT with IoT.js on ARTIK05x**,** JubiLinux (A community debian port) on Intel Edison board and Raspbian on Raspberry Pi zero**. 
 
-![addons.png](./file/images/addons.png)
+![addons.png](./file/image/addons.png)
 
 ### “Privacy by Design”
 
@@ -32,11 +33,11 @@ From privacy aspect, **The "Things" Gateway provides a system for safely authori
 
 Details on “things” privacy have been discussed at our recent blog “[An End-to-End Web IoT Demo Using Mozilla Gateway](https://s-opensource.org/2018/05/31/an-end-to-end-web-iot-demo-using-mozilla-gateway/)” and talk “[The Complex IoT Equation](https://www.slideshare.net/SamsungOSG/the-complex-iot-equation-and-floss-solutions-101449596/)”. Basically we have created a rental holiday use case to discuss **“things” ownership** and **“things” usership**. 
 
-![uc.png](./file/images/uc.png)
+![uc.png](./file/image/uc.png)
 
 The diagram below shows an example of User Interface from our demo on a third party application requesting consent from the Things’ owner.
 
-![ui.png](./file/images/ui.png)
+![ui.png](./file/image/ui.png)
 
 #### PWA for “Things” Controller
 The demo has created a PWA as “Things” Controller. In PWAs, **you can only register service workers on pages served over HTTPS**. Since service workers process all network requests from the web app in the background, this is essential to prevent a man-in-the-middle attack. PWAs can **work offline**. From privacy perspective, this potentially offers us possibilities to:
