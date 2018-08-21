@@ -8,7 +8,7 @@ The End to end Web IoT demo is designed to allow an authorized user to access �
 
 The demo has three parts: the home gateway that runs **Mozilla gateway framework**, Webthings (or “things”) that connect to gateway as **"Things" add-ons**, and a **PWA (Progressive Web Application)** to control “things”. Gateway is connected to either Mozilla cloud or your own cloud if you have one. All “things” were designed as add-ons for gateway following Web of Things proposals. To control “things”, we have created a PWA (Progressive Web Application) that runs on mobile devices.
 
-![Demo Overview](./file/images/overview.png)
+![Demo Overview](./file/image/overview.png)
 
 ### “Things” Add-ons
 
