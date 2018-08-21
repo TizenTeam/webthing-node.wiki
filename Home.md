@@ -23,12 +23,29 @@ Mozilla IoT has support for gateway framework on **Raspberry Pi 3** and provides
 ### “Privacy by Design”
 
 When making choices on technologies for the demo, we intend to have “privacy awareness” in mind. Some of the security and privacy issues have been or being addressed at gateway and “Things” controller application. 
-The Things Gateway
+
+#### The Things Gateway
 Mozilla “Project Things” aims at “building a decentralized ‘Internet of Things’ that is focused on security, privacy, and interoperability”, as stated by the company. 
 
-The framework has provided solution for secure remote access. Secure remote access is achieved using HTTPS via encrypted tunneling. Basically, the “Things Project” provides a TLS tunnelling service via its registration server to allow people to easily set up a secure subdomain during first time setup . An SSL certificate is generated via LetsEncrypt and a secure tunnel from a Mozilla cloud server to the gateway is set up using PageKite.
+The framework has provided solution for secure remote access. **Secure remote access is achieved using HTTPS via encrypted tunneling**. Basically, the “Things Project” provides a TLS tunnelling service via its registration server to allow people to easily **set up a secure subdomain during first time setup** . An SSL certificate is generated via [LetsEncrypt](https://letsencrypt.org/) and a secure tunnel from a Mozilla cloud server to the gateway is set up using [PageKite](https://pagekite.net/).
 
-From privacy aspect, The Things Gateway provides a system for safely authorizing third-party applications using the de-facto authorization standard OAuth 2.0. When a third-party application needs to access or control another person’s Things, it always requires consent from the Things’ owner. The owner can decide the scope of the access token granted to the third-party application. Things’ owner also has options to delete or revoke the tokens that are assigned to the third-party application. 
+From privacy aspect, **The "Things" Gateway provides a system for safely authorizing third-party applications using the de-facto authorization standard OAuth 2.0**. When a third-party application needs to access or control another person’s Things, it **always requires consent from the Things’ owner. The owner can decide the scope of the access token granted to the third-party application**. Things’ owner also has options to delete or revoke the tokens that are assigned to the third-party application. 
 
-Details on “things” privacy have been discussed at our recent blog “An End-to-End Web IoT Demo Using Mozilla Gateway” and talk “The Complex IoT Equation”. Basically we have created a rental holiday use case to discuss “things” ownership and “things” usership. 
+Details on “things” privacy have been discussed at our recent blog “[An End-to-End Web IoT Demo Using Mozilla Gateway](https://s-opensource.org/2018/05/31/an-end-to-end-web-iot-demo-using-mozilla-gateway/)” and talk “[The Complex IoT Equation](https://www.slideshare.net/SamsungOSG/the-complex-iot-equation-and-floss-solutions-101449596/)”. Basically we have created a rental holiday use case to discuss **“things” ownership** and **“things” usership**. 
+
+[Insert ownership/usership use case image]
+
+The diagram below shows an example of User Interface from our demo on a third party application requesting consent from the Things’ owner.
+
+[insert UI for things content]
+
+#### PWA for “Things” Controller
+The demo has created a PWA as “Things” Controller. In PWAs, **you can only register service workers on pages served over HTTPS**. Since service workers process all network requests from the web app in the background, this is essential to prevent a man-in-the-middle attack. PWAs can **work offline**. From privacy perspective, this potentially offers us possibilities to:
+*** Minimize Collecting, storing, and using user data as much as possible.**
+*** Know where the data resides.**
+
+## Demo Setup
+All details on demo setups can be access at:
+https://github.com/rzr/webthing-iotjs/blob/master/docs/README.md
+
 
